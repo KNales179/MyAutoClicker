@@ -1,0 +1,7 @@
+debug/
+.venv/
+build/
+dist/
+__pycache__/
+*.pyc
+*.lnk
